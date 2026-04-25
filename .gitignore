@@ -215,6 +215,9 @@ nbdist/
 
 # End of https://www.toptal.com/developers/gitignore/api/java,intellij,netbeans,visualstudiocode,eclipse
 
+# Node
+node_modules/
+
 # Add git related ignores
 *.diff
 *.rej

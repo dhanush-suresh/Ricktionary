@@ -1,0 +1,20 @@
+{
+  "name": "ricktionary",
+  "version": "1.0.0",
+  "description": "The repository is divided into 3 modules",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gamma.us-west-2.modeled-gateway.integrations.bigweaver.aws.dev/dhanush-suresh/Ricktionary.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "stripe": "^22.1.0"
+  }
+}
